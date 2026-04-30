@@ -1,4 +1,40 @@
+Présentation de libdrm
+
+    Fonction : Bibliothèque logicielle « userspace » permettant d'accéder au gestionnaire de rendu direct (DRM) sous Linux, BSD et autres systèmes similaires.
+
+    Rôle technique : Elle sert d'interface (wrappers) pour les appels système ioctl afin d'éviter l'exposition directe de l'interface noyau.
+
+    Usage : Essentielle pour les pilotes graphiques tels que Mesa DRI, les pilotes X et libva.
+
+Gestion des fichiers (Dépôt)
+
+    Contenu : Le projet inclut des répertoires pour divers chipsets (Intel, Radeon, Nouveau, Exynos, Rockchip, etc.) et des outils de configuration.
+
+    Dernière mise à jour notable : Mise à jour du module Rockchip RGA (rockchip_rga.c) en avril 2016.
+
+Instructions de compilation et d'installation
+
+Le projet utilise les outils standard autotools :
+
+    Configuration :
+
+        Exécuter ./configure.
+
+        Note : Pour une installation système, utiliser les options --prefix=/usr et --exec-prefix=/.
+
+        Note (Git) : Pour un clone Git, lancer d'abord ./autogen.sh.
+
+    Compilation : Exécuter la commande make.
+
+    Installation : Exécuter make install (nécessite les droits root pour les répertoires système).
+
+Compatibilité
+
+    Une nouvelle version de libdrm reste compatible avec les versions plus anciennes du noyau (kernel). Cependant, les nouvelles fonctionnalités du pilote DRM du noyau requièrent souvent une mise à jour de la bibliothèque.
+
 libdrm - userspace library for drm
+
+Old README
 
 This  is libdrm,  a userspace  library for  accessing the  DRM, direct
 rendering  manager, on  Linux,  BSD and  other  operating systes  that

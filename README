@@ -1,3 +1,6 @@
+LIBDRM-ROCKCHIP pour soc RK3588, fork Trak-unixbased
+
+
 Présentation de libdrm
 
     Fonction : Bibliothèque logicielle « userspace » permettant d'accéder au gestionnaire de rendu direct (DRM) sous Linux, BSD et autres systèmes similaires.
